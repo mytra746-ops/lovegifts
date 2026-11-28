@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Love Gifts – Bags, bottles & gifts</title>
+<meta name="description" content="Character bags, lunch boxes, bottles, return gifts and corporate gift sets.">
+<meta name="theme-color" content="#F2B01E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0F3D3E;--sun:#F2B01E;--chilli:#E4572E;--mint:#E8F3EF;--paper:#fff;--muted:#4d6a6a;--line:#cfe0da;--r:14px}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.55}
+h1,h2,h3{font-family:"Baloo 2",sans-serif;line-height:1.1}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--chilli);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.bar{background:var(--ink);color:#fff;text-align:center;font-size:.9rem;padding:8px 12px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:24px;height:64px}
+.logo{font-family:"Baloo 2";font-weight:800;font-size:1.7rem;text-decoration:none;margin-right:auto}
+.logo span{color:var(--chilli)}
+nav a{text-decoration:none;font-weight:500;margin-left:20px}
+nav a:hover{color:var(--chilli)}
+.cartbtn{background:var(--sun);border:0;border-radius:99px;padding:9px 18px;font:700 .95rem Figtree;cursor:pointer;color:var(--ink)}
+.hero{background:var(--sun);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding-top:56px;padding-bottom:56px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800}
+.hero p{max-width:46ch;margin:16px 0 26px;font-size:1.1rem}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:99px;border:0;cursor:pointer;font-family:inherit;font-size:1rem}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink);margin-left:10px}
+.stack{position:relative;height:300px}
+.tier{position:absolute;left:50%;width:240px;height:84px;border-radius:20px;transform:translateX(-50%);box-shadow:0 6px 0 rgba(15,61,62,.25)}
+.tier:nth-child(1){bottom:0;background:var(--chilli)}
+.tier:nth-child(2){bottom:92px;background:var(--ink)}
+.tier:nth-child(3){bottom:184px;background:#fff;height:70px}
+.tier::after{content:"";position:absolute;inset:50% 18px auto;height:6px;border-radius:3px;background:rgba(255,255,255,.35)}
+.tier:nth-child(3)::after{background:var(--sun)}
+.perks{background:var(--mint);border-bottom:1px solid var(--line)}
+.perks ul{list-style:none;padding:14px 0;display:flex;gap:10px 34px;flex-wrap:wrap;justify-content:center;font-weight:700;font-size:.95rem}
+section{padding:60px 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.head h2{font-size:2.2rem}
+.head p{color:var(--muted)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{border:2px solid var(--ink);background:#fff;color:var(--ink);border-radius:99px;padding:7px 16px;font:700 .9rem Figtree;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px}
+.card{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.pic{height:250px;background:var(--mint)}
+.pic img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.desc{color:var(--muted);font-size:.92rem}
+.pic i{width:84px;height:104px;border-radius:18px;background:rgba(255,255,255,.9);box-shadow:inset 0 -16px 0 rgba(15,61,62,.18)}
+.pic i.wide{width:130px;height:78px}
+.pic i.tall{width:56px;height:128px;border-radius:22px 22px 14px 14px}
+.off{position:absolute;top:10px;left:10px;background:var(--chilli);color:#fff;font-size:.8rem;font-weight:700;border-radius:99px;padding:2px 10px}
+.info{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.info h3{font-size:1.2rem}
+.price b{font-size:1.1rem}
+.price s{color:var(--muted);margin-left:8px;font-size:.9rem}
+.info button{margin-top:auto;border:2px solid var(--ink);background:#fff;border-radius:99px;padding:9px;font:700 .95rem Figtree;cursor:pointer;color:var(--ink)}
+.info button:hover{background:var(--ink);color:#fff}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.tile{border-radius:var(--r);padding:44px 32px;min-height:230px;display:flex;flex-direction:column;justify-content:end;gap:14px;text-decoration:none}
+.tile h3{font-size:2rem}
+.tile span{font-weight:700;text-decoration:underline}
+.combo{background:var(--ink);color:#fff;border-radius:var(--r);padding:48px 32px;text-align:center}
+.combo h2{font-size:2.3rem;margin-bottom:8px}
+.combo .btn{background:var(--sun);color:var(--ink);margin-top:20px}
+details{border-bottom:1px solid var(--line);padding:16px 0}
+summary{font-weight:700;cursor:pointer;font-size:1.05rem}
+details p{margin-top:8px;color:var(--muted);max-width:70ch}
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.reviews blockquote{background:var(--mint);border-radius:var(--r);padding:20px}
+.reviews cite{display:block;margin-top:10px;font-weight:700;font-style:normal}
+.news{background:var(--sun);text-align:center}
+.news form{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.news input{padding:12px 18px;border-radius:99px;border:2px solid var(--ink);min-width:260px;font:inherit}
+footer{background:var(--ink);color:#d7e8e3;padding:44px 0 90px}
+footer .wrap{display:grid;grid-template-columns:2fr 1fr 1fr 1.4fr;gap:28px}
+footer h4{color:#fff;margin-bottom:8px}
+footer a{display:block;text-decoration:none;padding:2px 0}
+footer a:hover{color:var(--sun)}
+.wa{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#073b1d;font-weight:700;text-decoration:none;border-radius:99px;padding:12px 20px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+#drawer{position:fixed;inset:0 0 0 auto;width:min(380px,100%);background:#fff;z-index:40;transform:translateX(105%);transition:transform .25s;box-shadow:-8px 0 30px rgba(0,0,0,.2);display:flex;flex-direction:column}
+#drawer.open{transform:none}
+#drawer header{position:static;display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+#items{flex:1;overflow:auto;padding:0 20px}
+.line{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.line button{border:0;background:none;color:var(--chilli);font-weight:700;cursor:pointer}
+#foot{padding:16px 20px;border-top:1px solid var(--line)}
+#foot .btn{width:100%;text-align:center;margin-top:10px}
+.reels{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.reel{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff;aspect-ratio:9/16;max-height:520px}
+.reel iframe{width:100%;height:100%;border:0;display:block}
+.reel.ph{display:grid;place-items:center;text-align:center;padding:24px;background:var(--mint);text-decoration:none;aspect-ratio:9/12}
+.reel.ph b{display:block;font:800 1.3rem "Baloo 2"}
+.wabtn{display:inline-block;background:#25D366;color:#073b1d;font-weight:700;text-decoration:none;border-radius:99px;padding:13px 24px}
+.connect{background:var(--mint);text-align:center}
+@media(max-width:800px){nav{display:none}.hero .wrap,.split{grid-template-columns:1fr}.stack{height:250px}footer .wrap{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="bar">Flat ₹99 shipping across India · Cash on delivery available</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#">Love<span>Gifts</span></a>
+  <nav aria-label="Main"><a href="#shop">Lunch boxes</a><a href="#shop">Bottles</a><a href="#shop">Bags</a><a href="#shop">Combos</a><a href="#reels">Videos</a><a href="#faq">FAQ</a><a data-wa target="_blank" rel="noopener" href="#">WhatsApp</a></nav>
+  <button class="cartbtn" id="open">Enquiry list (<span id="count">0</span>)</button>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Bags, bottles and gifts they will love.</h1>
+    <p>Character bags, lunch boxes, bottles, return gifts and corporate gift sets, all in one place.</p>
+    <a class="btn" href="#shop">Browse products</a><a class="btn alt" href="#combos">Corporate gifting</a>
+  </div>
+  <div class="stack" aria-hidden="true"><div class="tier"></div><div class="tier"></div><div class="tier"></div></div>
+</div></div>
+
+<div class="perks"><div class="wrap"><ul>
+  <li>Return gifts for parties</li><li>Corporate and bulk orders</li><li>Branded gift packaging</li><li>Chat with us on WhatsApp</li>
+</ul></div></div>
+
+<section id="shop"><div class="wrap">
+  <div class="head"><div><h2>Shop the range</h2><p>Pick a category and add what you like to your enquiry list.</p></div></div>
+  <div class="tabs" id="tabs" role="group" aria-label="Filter products"></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap split">
+  <a class="tile" href="#shop" style="background:#fbd7cc"><h3>Made for school days</h3><span>Shop kids</span></a>
+  <a class="tile" href="#shop" style="background:var(--mint)"><h3>Made for office lunches</h3><span>Shop office</span></a>
+</div></section>
+
+<section id="combos" style="padding-top:0"><div class="wrap"><div class="combo">
+  <h2>Bulk, return-gift and corporate orders</h2>
+  <p>Tell us your quantity and budget on WhatsApp and we will put a set together.</p>
+  <a class="btn" data-wa target="_blank" rel="noopener" href="#">Ask for a quote</a>
+</div></div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap" style="max-width:820px">
+  <div class="head"><h2>Questions parents ask</h2></div>
+  <details><summary>How do I get a price?</summary><p>Add products to your enquiry list and send it on WhatsApp. We reply with prices and availability.</p></details>
+  <details><summary>Can gift sets carry my logo?</summary><p>Corporate and executive gift sets can be customised with branded packaging. Message us with your requirements.</p></details>
+  <details><summary>How long does delivery take?</summary><p>Metros usually get orders in 2–4 working days, other cities in 4–7. Shipping is a flat ₹99.</p></details>
+  <details><summary>Can I pay cash on delivery?</summary><p>Yes. Pay online instead to get ₹150 off.</p></details>
+  <details><summary>What if my order arrives damaged?</summary><p>Send a photo within 7 days and we replace it free.</p></details>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>What customers say</h2></div>
+  <div class="reviews">
+    <blockquote>Leakproof and easy to carry. My daughter loves the colour.<cite>Sample customer, Pune</cite></blockquote>
+    <blockquote>Good grip, easy to wash, and it keeps water cold all day.<cite>Sample customer, Delhi</cite></blockquote>
+    <blockquote>Stylish and compact. Delivery was fast.<cite>Sample customer, Noida</cite></blockquote>
+  </div>
+</div></section>
+
+<section id="reels"><div class="wrap">
+  <div class="head"><div><h2>See it in action</h2><p>Real lunches, straight from our Instagram.</p></div>
+  <a class="btn alt" data-ig target="_blank" rel="noopener" href="#" style="margin:0">Follow on Instagram</a></div>
+  <div class="reels" id="reelList"></div>
+</div></section>
+
+<section class="connect"><div class="wrap">
+  <h2 style="font-size:2.2rem">Questions about sizes, gifting or orders?</h2>
+  <p style="margin:8px 0 20px">Message us on WhatsApp and we will reply within working hours.</p>
+  <a class="wabtn" data-wa target="_blank" rel="noopener" href="#">Connect on WhatsApp</a>
+</div></section>
+
+<section class="news"><div class="wrap">
+  <h2 style="font-size:2.2rem">₹100 off your first order</h2>
+  <p>New lunch boxes, restocks and sales, straight to your inbox.</p>
+  <form id="sub"><label class="sr" for="em" style="position:absolute;left:-9999px">Email address</label><input id="em" type="email" placeholder="Email address" required><button class="btn">Subscribe</button></form>
+  <p id="subMsg" role="status" style="margin-top:10px;font-weight:700"></p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div><h4>Love Gifts</h4><p>Bags, bottles, return gifts and corporate gift sets for every occasion. Replace this text with your own story.</p></div>
+  <div><h4>Shop</h4><a href="#shop">All products</a><a href="#shop">Lunch boxes</a><a href="#shop">Bottles</a><a href="#combos">Combos</a></div>
+  <div><h4>Help</h4><a href="#faq">FAQ</a><a href="#">Shipping policy</a><a href="#">Refund policy</a><a href="#">Privacy policy</a></div>
+  <div><h4>Contact</h4><p>Your address here<br>+91 00000 00000<br>Mon–Sat, 10am–6pm</p><a data-wa target="_blank" rel="noopener" href="#">WhatsApp us</a><a data-ig target="_blank" rel="noopener" href="#">Instagram</a></div>
+</div></footer>
+
+<a class="wa" data-wa target="_blank" rel="noopener" href="#">Chat on WhatsApp</a>
+
+<aside id="drawer" aria-label="Enquiry list" aria-hidden="true">
+  <header><h3>Your enquiry list</h3><button class="cartbtn" id="close">Close</button></header>
+  <div id="items"></div>
+  <div id="foot"><p style="font-size:.9rem;color:var(--muted)">Send your list on WhatsApp and we will reply with prices and availability.</p>
+  <a class="btn" id="order" href="#" target="_blank" rel="noopener">Send enquiry on WhatsApp</a></div>
+</aside>
+
+<script>
+/* ===== EDIT THESE ===== */
+const WA_NUMBER="910000000000";          // country code + number, no + or spaces
+const IG_HANDLE="yourhandle";            // Instagram username, no @
+const REELS=[];                          // paste reel IDs, e.g. ["DfW5IzNMhqp","DfB29b5seWP"]
+/* ====================== */
+const WA_HI="Hi! I have a question.";
+document.querySelectorAll("[data-wa]").forEach(a=>a.href="https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(WA_HI));
+document.querySelectorAll("[data-ig]").forEach(a=>a.href="https://www.instagram.com/"+IG_HANDLE+"/");
+document.getElementById("reelList").innerHTML=REELS.length
+ ?REELS.map(id=>`<div class="reel"><iframe src="https://www.instagram.com/reel/${id}/embed" title="Instagram reel" loading="lazy" allowfullscreen></iframe></div>`).join("")
+ :`<a class="reel ph" href="https://www.instagram.com/${IG_HANDLE}/" target="_blank" rel="noopener"><span><b>Watch our reels on Instagram</b>Tap to open @${IG_HANDLE}</span></a>`;
+const P=[{"n": "Printed Character Carry Bags","c": "Bags","d": "Colourful reusable carry bags with popular character-inspired designs, ideal for shopping, gifting and everyday outings.","img": "images/printed-character-carry-bags.jpg"},{"n": "Insulated Lunch Bags","c": "Bags","d": "Stylish insulated lunch bags with easy-carry handles to keep meals packed neatly for school, work or travel.","img": "images/insulated-lunch-bags.jpg"},{"n": "Designer Handbags","c": "Bags","d": "Trendy printed handbags with playful patterns and decorative handles for everyday fashion and casual outings.","img": "images/designer-handbags.jpg"},{"n": "Barbie-Style Mini Purses","c": "Bags","d": "Pretty embellished mini purses with pearl-style handles and decorative details, ideal for parties and special occasions.","img": "images/barbie-style-mini-purses.jpg"},{"n": "Bag Hanging Charms","c": "Accessories","d": "Cute, compact hanging charms that add a fun touch to handbags, backpacks and travel accessories.","img": "images/bag-hanging-charms.jpg"},{"n": "Decorative Stickers","c": "Accessories","d": "Colourful 3D-style stickers for decorating notebooks, bottles, phone cases and craft projects.","img": "images/decorative-stickers.jpg"},{"n": "Return Gift Pouches","c": "Return gifts","d": "Bright, playful pouch-style bags that make small gifts and party return gifts more attractive.","img": "images/return-gift-pouches.jpg"},{"n": "Return Gift Bags","c": "Return gifts","d": "Decorative paper gift bags with baby-themed prints for birthdays, baby showers and celebrations.","img": "images/return-gift-bags.jpg"},{"n": "Kids' Pencil Pouches & Mini Backpacks","c": "Kids & school","d": "Fun character-themed storage accessories that keep stationery and small essentials organised.","img": "images/kids-pencil-pouches-backpacks.jpg"},{"n": "Novelty Pens & Pencils","c": "Kids & school","d": "Novelty writing accessories with playful character toppers, great for school use and gifting.","img": "images/novelty-pens-pencils.jpg"},{"n": "Sipper Bottles","c": "Bottles & lunch boxes","d": "Reusable bottles in cheerful prints with carry-friendly designs for daily hydration at school or on the go.","img": "images/sipper-bottles.jpg"},{"n": "Compartment Lunch Boxes","c": "Bottles & lunch boxes","d": "Multi-compartment lunch boxes that keep different food items organised for everyday meals.","img": "images/compartment-lunch-boxes.jpg"},{"n": "Corporate Gift Sets","c": "Corporate gifts","d": "Customisable gift combinations with useful everyday items and branded packaging for clients and employees.","img": "images/corporate-gift-sets.jpg"},{"n": "Festive & Celebration Gift Hampers","c": "Corporate gifts","d": "Premium-looking gift boxes filled with assorted treats and keepsakes for festive occasions and celebrations.","img": "images/festive-gift-hampers.jpg"},{"n": "Branded Executive Gift Sets","c": "Corporate gifts","d": "Coordinated sets with bottles, notebooks and pens, suitable for employee and client gifting.","img": "images/branded-executive-gift-sets.jpg"}];
+const cats=["All",...new Set(P.map(x=>x.c))];
+let cat="All",cart=[];
+const $=s=>document.querySelector(s),money=n=>"₹"+n.toLocaleString("en-IN");
+function tabs(){$("#tabs").innerHTML=cats.map(c=>`<button aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join("")}
+function grid(){
+  $("#grid").innerHTML=P.map((x,i)=>({x,i})).filter(o=>cat==="All"||o.x.c===cat).map(({x,i})=>
+    `<article class="card"><div class="pic"><img src="${x.img}" alt="${x.n}" loading="lazy"></div>
+    <div class="info"><h3>${x.n}</h3><p class="desc">${x.d}</p><div class="price"><b>Price on request</b></div>
+    <button data-add="${i}">Add to enquiry list</button></div></article>`).join("");
+}
+function render(){
+  $("#count").textContent=cart.length;
+  $("#items").innerHTML=cart.length?cart.map((x,i)=>`<div class="line"><span>${x.n}</span><button data-rm="${i}">Remove</button></div>`).join(""):"<p style='padding:20px 0'>Your list is empty. Add products you want to enquire about.</p>";
+  const msg="Hi! I'd like prices and availability for:\n"+cart.map(x=>"- "+x.n).join("\n");
+  $("#order").href="https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg);
+  $("#order").style.display=cart.length?"block":"none";
+}
+const d=$("#drawer"),setD=o=>{d.classList.toggle("open",o);d.setAttribute("aria-hidden",!o)};
+$("#tabs").onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;tabs();grid()}};
+$("#grid").onclick=e=>{const i=e.target.dataset.add;if(i!=null){cart.push(P[i]);render();setD(true)}};
+$("#items").onclick=e=>{const i=e.target.dataset.rm;if(i!=null){cart.splice(i,1);render()}};
+$("#open").onclick=()=>setD(true);$("#close").onclick=()=>setD(false);
+document.addEventListener("keydown",e=>{if(e.key==="Escape")setD(false)});
+$("#sub").onsubmit=e=>{e.preventDefault();$("#subMsg").textContent="Thanks! Connect this form to your email tool to collect sign-ups.";e.target.reset()};
+tabs();grid();render();
+</script>
+</body>
+</html>
